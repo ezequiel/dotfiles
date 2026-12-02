@@ -17,6 +17,19 @@ vim.keymap.set('n', ']c', function()
     vim.cmd('/' .. '^=======$')
   end)
 end)
+vim.keymap.set('n', '<leader>go', function()
+  vim.ui.open(('https://google.com/search?q=%s'):format(vim.uri_encode(vim.fn.expand('<cword>'))))
+end)
+vim.keymap.set('x', '<leader>go', function()
+  vim.ui.open(
+    ('https://google.com/search?q=%s'):format(
+      vim.uri_encode(
+        vim.trim(table.concat(vim.fn.getregion(vim.fn.getpos('.'), vim.fn.getpos('v'), { type = vim.fn.mode() }), ' '))
+      )
+    )
+  )
+  vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Esc>', true, false, true), 'n', false)
+end)
 
 vim.opt.laststatus = 0
 vim.opt.statusline = "%{repeat('─',winwidth('.'))}"
