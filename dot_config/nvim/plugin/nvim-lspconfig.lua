@@ -4,5 +4,6 @@ vim.pack.add({
 
 vim.lsp.enable({
   'cssls',
+  'eslint',
   'vtsls',
 })
