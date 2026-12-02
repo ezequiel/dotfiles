@@ -8,7 +8,7 @@ brew "git-absorb"
 brew "mise"
 brew "mpv"
 brew "msedit"
-brew "mysql"
+brew "mysql-client@8.4", link: true
 brew "streamlink"
 brew "tree"
 brew "zsh-syntax-highlighting"
