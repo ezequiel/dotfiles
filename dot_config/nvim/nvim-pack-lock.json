@@ -48,6 +48,10 @@
       "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
       "src": "https://github.com/folke/tokyonight.nvim"
     },
+    "vindent.vim": {
+      "rev": "f45058617fd5e3ce68270556318cdcd06abebd63",
+      "src": "https://github.com/jessekelighine/vindent.vim"
+    },
     "yazi.nvim": {
       "rev": "5f3e87e418fb39d6b05e426a4d69c2b275cffd63",
       "src": "https://github.com/mikavilpas/yazi.nvim"
