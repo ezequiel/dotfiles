@@ -1,5 +1,6 @@
 vim.keymap.set({ 'n', 'i', 'x' }, '<c-q>', '<cmd>q!<cr>')
 vim.keymap.set('n', 'vv', 'V')
+vim.keymap.set('n', 'gd', vim.lsp.buf.definition) -- LSP definition; <C-]> works too via tagfunc
 vim.keymap.set('n', '<C-j>', '<C-W>j')
 vim.keymap.set('n', '<C-k>', '<C-W>k')
 vim.keymap.set('n', '<C-h>', '<C-W>h')
