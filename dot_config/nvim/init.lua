@@ -7,6 +7,16 @@ vim.keymap.set('n', '<C-h>', '<C-W>h')
 vim.keymap.set('n', '<C-l>', '<C-W>l')
 vim.keymap.set('n', '<C-W>|', '<C-W>v')
 vim.keymap.set('n', '<C-W>-', '<C-W>s')
+vim.keymap.set('n', '[c', function()
+  pcall(function()
+    vim.cmd('?' .. '^=======$')
+  end)
+end)
+vim.keymap.set('n', ']c', function()
+  pcall(function()
+    vim.cmd('/' .. '^=======$')
+  end)
+end)
 
 vim.opt.laststatus = 0
 vim.opt.statusline = "%{repeat('─',winwidth('.'))}"
