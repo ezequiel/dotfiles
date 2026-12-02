@@ -9,11 +9,11 @@
       "src": "https://github.com/kwkarlwang/bufjump.nvim"
     },
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "fff": {
-      "rev": "5d21e4bbdf33a09f58975636208e30747bc8d918",
+      "rev": "eb584015bb6bb77a3f93e84520a8e47379ab8435",
       "src": "https://github.com/dmtrKovalenko/fff"
     },
     "gitportal.nvim": {
@@ -21,7 +21,7 @@
       "src": "https://codeberg.org/trevorhauter/gitportal.nvim"
     },
     "gitsigns.nvim": {
-      "rev": "ef707fb93301a9b856f36eae4c8f56f5b988a794",
+      "rev": "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "herdr-nvim-nav": {
@@ -29,7 +29,7 @@
       "src": "https://github.com/aimdevlee/herdr-nvim-nav"
     },
     "nvim-lspconfig": {
-      "rev": "993d048db0d83d8e8ba3f9cb376456321acdcce3",
+      "rev": "f3734e9e8c25ca94196296d53d3bc861057a1582",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "plenary.nvim": {
@@ -45,7 +45,7 @@
       "src": "https://github.com/rachartier/tiny-glimmer.nvim"
     },
     "tokyonight.nvim": {
-      "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+      "rev": "d8e9ca64c0b8e574051f14bf1486ecd12b81de89",
       "src": "https://github.com/folke/tokyonight.nvim"
     },
     "vindent.vim": {
@@ -53,7 +53,7 @@
       "src": "https://github.com/jessekelighine/vindent.vim"
     },
     "yazi.nvim": {
-      "rev": "5f3e87e418fb39d6b05e426a4d69c2b275cffd63",
+      "rev": "edb8d0563690b931fb9c3dfdee9d15c6b7a607a7",
       "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
