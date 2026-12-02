@@ -17,7 +17,6 @@ NODE_EXTRA_CA_CERTS = ""
 [settings]
 # install_before = "7d"
 activate_aggressive = true
-always_keep_download = false
 always_keep_install = false
 disable_default_registry = true
 experimental = true
